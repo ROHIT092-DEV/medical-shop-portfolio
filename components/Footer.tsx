@@ -1,4 +1,5 @@
 // Footer.tsx
+import Link from 'next/link';
 import React, { FC } from 'react';
 import { FaFacebook, FaInstagram, FaTwitter, FaLinkedin } from 'react-icons/fa';
 import { MdLocationOn, MdEmail, MdPhone } from 'react-icons/md';
@@ -22,29 +23,29 @@ const Footer: FC = () => {
           <h3 className="text-xl font-bold mb-4">Quick Links</h3>
           <ul className="space-y-2 text-sm">
             <li>
-              <a href="/" className="hover:text-purple-700">
+              <Link href="/" className="hover:text-purple-700">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/about" className="hover:text-purple-700">
+              <Link href="/about" className="hover:text-purple-700">
                 About Us
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/services" className="hover:text-purple-700">
+              <Link href="/services" className="hover:text-purple-700">
                 Services
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/testimonials" className="hover:text-purple-700">
+              <Link href="/testimonials" className="hover:text-purple-700">
                 Testimonials
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/contact" className="hover:text-purple-700">
+              <Link href="/contact" className="hover:text-purple-700">
                 Contact
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -69,18 +70,18 @@ const Footer: FC = () => {
 
           {/* Social Icons */}
           <div className="flex gap-4 mt-4">
-            <a href="#" className="hover:text-purple-700 text-lg">
+            <Link href="#" className="hover:text-purple-700 text-lg">
               <FaFacebook />
-            </a>
-            <a href="#" className="hover:text-purple-700 text-lg">
+            </Link>
+            <Link href="#" className="hover:text-purple-700 text-lg">
               <FaInstagram />
-            </a>
-            <a href="#" className="hover:text-purple-700 text-lg">
+            </Link>
+            <Link href="#" className="hover:text-purple-700 text-lg">
               <FaTwitter />
-            </a>
-            <a href="#" className="hover:text-purple-700 text-lg">
+            </Link>
+            <Link href="#" className="hover:text-purple-700 text-lg">
               <FaLinkedin />
-            </a>
+            </Link>
           </div>
         </div>
       </div>
